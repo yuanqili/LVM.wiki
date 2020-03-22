@@ -4,6 +4,7 @@
 
 - [高级语言虚拟机知识库](https://hllvm-group.iteye.com/group/wiki/)
 - [从表到里学习JVM实现 – RednaxelaFX](https://www.douban.com/doulist/2545443/)
+- [自己关于VM的帖的目录 – RednaxelaFX](https://www.iteye.com/blog/rednaxelafx-362738)
 
 ## Books
 
