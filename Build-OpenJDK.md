@@ -1,5 +1,3 @@
-# Build OpenJDK
-
 This wiki page describes how to build OpenJDK **11.0.7+8** (which, at the time of writing, the latest OpenJDK 11) on Ubuntu 19.10.
 
 > [Building OpenJDK](http://cr.openjdk.java.net/~ihse/demo-new-build-readme/common/doc/building.html) is obsolete, but still usable.
