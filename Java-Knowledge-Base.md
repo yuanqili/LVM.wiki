@@ -1,5 +1,3 @@
-# JVM Knowledge Base
-
 ## Blogs
 
 - [高级语言虚拟机知识库](https://hllvm-group.iteye.com/group/wiki/)
@@ -13,4 +11,4 @@
 
 ## Development
 
-- [Building OpenJDK](http://cr.openjdk.java.net/~ihse/demo-new-build-readme/common/doc/building.html)
+- [Build OpenJDK](https://github.com/yuanqili/LVM/wiki/Build-OpenJDK)
