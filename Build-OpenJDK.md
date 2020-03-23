@@ -39,7 +39,7 @@ bash configure --enable-debug --with-jvm-variants=server --enable-dtrace
 After every dependencies installed, and the correct toolchain, you should be able to start building OpenJDK.
 
 ```
-make images
+make
 ```
 
 ### Verifying Compilation
