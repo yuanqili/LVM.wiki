@@ -5,6 +5,7 @@
 - [自己关于VM的帖的目录 – RednaxelaFX](https://www.iteye.com/blog/rednaxelafx-362738)
 - [Deep Dive Into the New Java JIT Compiler – Graal](https://www.baeldung.com/graal-java-jit-compiler)
 - [AOT Compilation in HotSpot: Introduction](https://devblogs.microsoft.com/java/aot-compilation-in-hotspot-introduction/)
+- [Aleksey Shipilëv: One Stop Page](https://shipilev.net)
 
 ## Books
 
