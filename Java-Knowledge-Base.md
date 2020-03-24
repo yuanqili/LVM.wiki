@@ -1,8 +1,10 @@
-## Blogs
+## Articles
 
 - [高级语言虚拟机知识库](https://hllvm-group.iteye.com/group/wiki/)
 - [从表到里学习JVM实现 – RednaxelaFX](https://www.douban.com/doulist/2545443/)
 - [自己关于VM的帖的目录 – RednaxelaFX](https://www.iteye.com/blog/rednaxelafx-362738)
+- [Deep Dive Into the New Java JIT Compiler – Graal](https://www.baeldung.com/graal-java-jit-compiler)
+- [AOT Compilation in HotSpot: Introduction](https://devblogs.microsoft.com/java/aot-compilation-in-hotspot-introduction/)
 
 ## Books
 
