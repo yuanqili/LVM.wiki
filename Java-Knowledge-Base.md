@@ -6,6 +6,7 @@
 - [Deep Dive Into the New Java JIT Compiler – Graal](https://www.baeldung.com/graal-java-jit-compiler)
 - [AOT Compilation in HotSpot: Introduction](https://devblogs.microsoft.com/java/aot-compilation-in-hotspot-introduction/)
 - [Aleksey Shipilëv: One Stop Page](https://shipilev.net)
+- [Class Loaders in Java](https://www.baeldung.com/java-classloaders)
 
 ## Books
 
