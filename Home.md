@@ -7,4 +7,4 @@ Knowledge Base
 
 Notes
 
-- [Working with the JIT Compiler]()
+- [Working with the JIT Compiler](https://github.com/yuanqili/LVM/wiki/Working-with-the-JIT-Compiler)
