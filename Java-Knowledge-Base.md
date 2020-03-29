@@ -19,6 +19,7 @@
 ## Videos
 
 - [GraalVM for Java developers by Oleg Šelajev @ Spring I/O 2019](https://youtu.be/GinNxS3OSi0)
+- [Azul presentations](https://www.azul.com/resources/presentations/)
 
 ## Development
 
