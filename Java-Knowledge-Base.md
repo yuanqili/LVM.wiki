@@ -1,14 +1,15 @@
 ## Articles
 
 - [高级语言虚拟机知识库](https://hllvm-group.iteye.com/group/wiki/)
-- [从表到里学习JVM实现 – RednaxelaFX](https://www.douban.com/doulist/2545443/)
-- [自己关于VM的帖的目录 – RednaxelaFX](https://www.iteye.com/blog/rednaxelafx-362738)
+- [从表到里学习 JVM 实现 – RednaxelaFX](https://www.douban.com/doulist/2545443/)
+- [自己关于 VM 的帖的目录 – RednaxelaFX](https://www.iteye.com/blog/rednaxelafx-362738)
 - [Deep Dive Into the New Java JIT Compiler – Graal](https://www.baeldung.com/graal-java-jit-compiler)
 - [AOT Compilation in HotSpot: Introduction](https://devblogs.microsoft.com/java/aot-compilation-in-hotspot-introduction/)
 - [Aleksey Shipilëv: One Stop Page](https://shipilev.net)
 - [Class Loaders in Java](https://www.baeldung.com/java-classloaders)
 - [Mastering Java coldstart on AWS Lambda](https://medium.com/thundra/mastering-java-cold-start-on-aws-lambda-volume-1-21c30ce378b7)
 - [AWS Lambda – Compare coldstart time with different languages, memory, and code sizes](https://theburningmonk.com/2017/06/aws-lambda-compare-coldstart-time-with-different-languages-memory-and-code-sizes)
+- [Runtime Overview – OpenJDK documentation](https://openjdk.java.net/groups/hotspot/docs/RuntimeOverview.html)
 - [HotSpot JVM 的启动过程做了什么](https://www.zhihu.com/question/32247563/answer/55260195)
 
 ## Books
