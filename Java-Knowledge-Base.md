@@ -11,6 +11,7 @@
 - [AWS Lambda – Compare coldstart time with different languages, memory, and code sizes](https://theburningmonk.com/2017/06/aws-lambda-compare-coldstart-time-with-different-languages-memory-and-code-sizes)
 - [Runtime Overview – OpenJDK documentation](https://openjdk.java.net/groups/hotspot/docs/RuntimeOverview.html)
 - [HotSpot JVM 的启动过程做了什么](https://www.zhihu.com/question/32247563/answer/55260195)
+- [A guide to Java versions and features](https://dzone.com/articles/a-guide-to-java-versions-and-features)
 
 ## Books
 
