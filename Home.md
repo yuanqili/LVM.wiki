@@ -9,3 +9,4 @@ Notes
 
 - [Working with the JIT Compiler](https://github.com/yuanqili/LVM/wiki/Working-with-the-JIT-Compiler)
 - [Debug JDK](https://github.com/yuanqili/LVM/wiki/Debug-JDK)
+- [JVM Ballooning](https://github.com/yuanqili/LVM/wiki/JVM-Ballooning)
