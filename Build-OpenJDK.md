@@ -17,8 +17,8 @@ sudo update-alternatives --config gcc
 ```
 
 ```sh
-sudo update-alternatives --install /usr/bin/gcc g++ /usr/bin/g++-7 20
-sudo update-alternatives --install /usr/bin/gcc g++ /usr/bin/g++-9 10
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-7 20
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-9 10
 sudo update-alternatives --config g++
 ```
 
