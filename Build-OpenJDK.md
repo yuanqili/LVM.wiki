@@ -30,7 +30,14 @@ Clone the jdk11u-dev source code.
 git clone https://github.com/openjdk/jdk11u-dev/tree/master
 ```
 
-Run configuration file, and install any missing dependencies as instructed. For more configuration flags, check the link at top. The following command will build `linux-x86_64-normal-server-fastdebug` version.
+Run configuration file, and install any missing dependencies as instructed. For more configuration flags, check the link at top. The following command will build `linux-x86_64-normal-server-fastdebug` version. Below are simple dependencies I collected.
+
+```sh
+sudo apt install \
+    autoconf pigz pandoc zip systemtap-sdt-dev \
+    libcups2-dev libfontconfig1-dev libasound2-dev \
+    libx11-dev libxext-dev libxrender-dev libxrandr-dev libxtst-dev libxt-dev \
+```
 
 ```sh
 bash configure --enable-debug --with-jvm-variants=server --enable-dtrace
