@@ -36,7 +36,7 @@ Run configuration file, and install any missing dependencies as instructed. For 
 sudo apt install \
     autoconf pigz pandoc zip systemtap-sdt-dev \
     libcups2-dev libfontconfig1-dev libasound2-dev \
-    libx11-dev libxext-dev libxrender-dev libxrandr-dev libxtst-dev libxt-dev \
+    libx11-dev libxext-dev libxrender-dev libxrandr-dev libxtst-dev libxt-dev
 ```
 
 ```sh
