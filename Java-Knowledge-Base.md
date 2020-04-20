@@ -12,6 +12,8 @@
 - [Runtime Overview – OpenJDK documentation](https://openjdk.java.net/groups/hotspot/docs/RuntimeOverview.html)
 - [HotSpot JVM 的启动过程做了什么](https://www.zhihu.com/question/32247563/answer/55260195)
 - [A guide to Java versions and features](https://dzone.com/articles/a-guide-to-java-versions-and-features)
+- [Methods invocation inside a JVM](https://www.lohika.com/methods-invocation-inside-of-a-java-virtual-machine)
+
 
 ## Books
 
