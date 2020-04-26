@@ -27,7 +27,7 @@ sudo update-alternatives --config g++
 Clone the jdk11u-dev source code.
 
 ```sh
-git clone https://github.com/openjdk/jdk11u-dev/tree/master
+git clone https://github.com/openjdk/jdk11u-dev
 ```
 
 Run configuration file, and install any missing dependencies as instructed. For more configuration flags, check the link at top. The following command will build `linux-x86_64-normal-server-fastdebug` version. Below are simple dependencies I collected.
